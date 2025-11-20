@@ -17,7 +17,7 @@ StoryBook - http://localhost:6006
 
 ## Или
 
-### NPM scripts
+### NPM scripts (Nodejs v22)
 
 ```bash
   npm i && npm run build && npm run start
