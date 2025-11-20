@@ -13,7 +13,14 @@ interface Props {
 
 export const MainTemplate = ({ children }: Props): JSX.Element => {
   return (
-    <main className={cn(styles.contentWrapper, 'max-w-7xl', 'bg-gray-100')}>
+    <main
+      className={cn(
+        styles.contentWrapper,
+        'max-w-7xl',
+        'bg-gray-100',
+        'min-h-screen'
+      )}
+    >
       {children}
     </main>
   )
