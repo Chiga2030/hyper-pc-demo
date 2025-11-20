@@ -16,15 +16,16 @@ export const metadata: Metadata = {
   },
 }
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode
 }>) {
   return (
     <html lang="ru">
-      <body className={ `${ robotoFont.variable }` }>
+      <body className={`${robotoFont.variable}`}>
+        <MainTemplate>{children}</MainTemplate>
       </body>
     </html>
-  );
+  )
 }
