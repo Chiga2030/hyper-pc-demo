@@ -15,11 +15,13 @@ interface Props {
 
 export const ProductCard = ({ product }: Props) => {
   return (
-    <Card className="overflow-hidden p-4 h-full">
-      <CardContent className={'flex gap-4'}>
+    <Card className="overflow-hidden p-4 h-full w-full md:w-auto">
+      <CardContent
+        className={'flex flex-col-reverse lg:flex-row gap-4 items-center'}
+      >
         <div
           className={
-            'w-[500px] h-[100%] gap-4 flex flex-col justify-between h-auto'
+            ' md:w-[500px] h-[100%] gap-4 flex flex-col justify-between h-auto'
           }
         >
           <div>
