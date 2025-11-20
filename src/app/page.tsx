@@ -1,4 +1,4 @@
-import { ProductCatalog } from '@/entities'
+import { ProductCatalog } from '@/widgets'
 import { SearchParams } from '@/shared/api/model/types'
 import { redirect } from 'next/navigation'
 

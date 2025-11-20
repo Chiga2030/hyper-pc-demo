@@ -1,6 +1,6 @@
 import { Product, SearchParams } from '@/shared/api/model/types'
-import { CatalogWithInfinityLoader } from '../../entities/ProductCatalog/CatalogWithInfinityLoader/CatalogWithInfinityLoader'
-import { catalogQuery } from '../../entities/ProductCatalog/api/catalogQuery'
+import { CatalogWithInfinityLoader } from '../../entities/CatalogWithInfinityLoader/CatalogWithInfinityLoader'
+import { catalogQuery } from '../../entities/CatalogWithInfinityLoader/api/catalogQuery'
 
 interface Props {
   searchParams: SearchParams
