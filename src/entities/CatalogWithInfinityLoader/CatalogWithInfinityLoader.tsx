@@ -80,7 +80,7 @@ export const CatalogWithInfinityLoader = ({
 
       {isLoading && (
         <div className={'fixed top-10 left-10'}>
-          <Spinner />
+          <Spinner className={'size-8'} />
         </div>
       )}
     </>
