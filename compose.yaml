@@ -1,0 +1,14 @@
+services:
+  app:
+    build: .
+    image: hyper-pc-demo
+    ports:
+      - 3000:3000
+    command: npm run start
+
+  storybook:
+    build: .
+    image: hyper-pc-demo-story
+    ports:
+      - 6006:6006
+    command: npm run storybook
