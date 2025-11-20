@@ -4,7 +4,7 @@ import { RefObject, useEffect, useRef, useState } from 'react'
 import { CatalogGrig } from './ui/CatalogGrig/CatalogGrig'
 import { CatalogItem } from './ui/CatalogItem/CatalogItem'
 import { Product } from '@/shared/api'
-import { Spinner } from '@/shared/ui/spinner'
+import { Spinner } from '@/shared/ui/spinner/spinner'
 import { debounce } from 'throttle-debounce'
 import { useCatalogQuery } from './api/useCatalogQuery/useCatalogQuery'
 

@@ -1,4 +1,4 @@
-import { ItemGroup } from '@/shared/ui/item'
+import { ItemGroup } from '@/shared/ui/item/item'
 import { forwardRef, JSX, ReactNode } from 'react'
 
 interface Props {

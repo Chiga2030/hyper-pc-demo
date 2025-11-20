@@ -1,6 +1,11 @@
 import { endPoints, Product } from '@/shared/api'
-import { Button } from '@/shared/ui/button'
-import { Card, CardContent, CardDescription, CardTitle } from '@/shared/ui/card'
+import { Button } from '@/shared/ui/button/button'
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardTitle,
+} from '@/shared/ui/card/card'
 import { Heart } from 'lucide-react'
 import Image from 'next/image'
 

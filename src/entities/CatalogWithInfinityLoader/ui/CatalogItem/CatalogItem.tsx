@@ -5,7 +5,7 @@ import {
   ItemDescription,
   ItemHeader,
   ItemTitle,
-} from '@/shared/ui/item'
+} from '@/shared/ui/item/item'
 import Image from 'next/image'
 import Link from 'next/link'
 import { JSX } from 'react'

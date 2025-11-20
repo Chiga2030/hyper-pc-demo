@@ -1,5 +1,9 @@
-import { Button } from '@/shared/ui/button'
-import { Tooltip, TooltipContent, TooltipTrigger } from '@/shared/ui/tooltip'
+import { Button } from '@/shared/ui/button/button'
+import {
+  Tooltip,
+  TooltipContent,
+  TooltipTrigger,
+} from '@/shared/ui/tooltip/tooltip'
 import { MoveLeft } from 'lucide-react'
 import Link from 'next/link'
 
